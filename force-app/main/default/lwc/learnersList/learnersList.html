@@ -1,0 +1,16 @@
+<template>
+    <lightning-card title="Learners List">
+        <div class="slds-p-around_medium">
+            <template for:each={learners} for:item="learner">
+                <div key={learner.id} class="slds-box slds-m-bottom_small">
+                    <p><strong>Name:</strong> {learner.name}</p>
+                    <p><strong>Email:</strong> {learner.email}</p>
+                    <p><strong>Course:</strong> {learner.course}</p>
+                    <p><strong>Batch:</strong> {learner.batch}</p>
+                    <p><strong>Progress:</strong> {learner.progress}%</p>
+                    <p><strong>Status:</strong> {learner.status}</p>
+                </div>
+            </template>
+        </div>
+    </lightning-card>
+</template>

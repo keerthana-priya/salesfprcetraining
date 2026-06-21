@@ -1,0 +1,25 @@
+<template>
+    <lightning-card title="Result of Calculation">
+        <div class="slds-var-p-around_small">
+            <div>
+                {result}
+            </div>
+        </div>
+    </lightning-card>
+    <lightning-card title="Input and calculation">
+        <div class="slds-var-p-around_small">
+            <div>
+                <lightning-input label="Number1" type="number" value={number1} onchange={Number1Change}></lightning-input>
+            </div>
+            <div>
+                <lightning-input label="Number2" type="number" value={number2} onchange={Number2Change}></lightning-input>
+            </div>
+            <div class="slds-var-p-top_small">
+                Operation: 
+                <lightning-button label="add" onclick={addNumbers}></lightning-button>
+                <lightning-button label="sub" onclick={subtractNumbers}></lightning-button>
+                <lightning-button label="mul" onclick={multiplyNumbers}></lightning-button>
+            </div>
+        </div>
+    </lightning-card>
+</template>

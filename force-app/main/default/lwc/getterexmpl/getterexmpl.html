@@ -1,0 +1,18 @@
+<template>
+    <lightning-card title="Getter - Concatenate values">
+        <div class="slds-var-p-around_small">
+            <div>
+                <lightning-input label="Title" type="text" value={title} onchange={titleChanged}></lightning-input>
+            </div>
+            <div>
+                <lightning-input label="FirstName" type="text" value={firstname} onchange={firstnameChanged}></lightning-input>
+            </div>
+            <div>
+                <lightning-input label="LastName" type="text" value={lastname} onchange={lastnameChanged}></lightning-input>
+            </div>
+            <div class="slds-var-p-top_small">
+                {fullname}
+            </div>
+        </div>
+    </lightning-card>
+</template>

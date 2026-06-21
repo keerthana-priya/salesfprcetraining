@@ -1,0 +1,27 @@
+<template>
+    <div class="container">
+    <lightning-card title="Lightning-record-view-form Example">
+        <lightning-record-view-form record-id={recordId} 
+                        object-api-name={objectApiName}>
+            <div style="background-color: aqua;">
+               <lightning-output-field field-name={nameField}></lightning-output-field>
+            </div>
+            <div style="background-color: blue;">
+            <lightning-output-field field-name={industryField} ></lightning-output-field>
+            </div>
+            <div style="background-color: green;">
+            <lightning-output-field field-name={annualRevenueField} ></lightning-output-field>
+            </div>
+            <div style="background-color: yellow;">
+            <lightning-output-field field-name={phoneField} ></lightning-output-field>
+            </div>  
+            <div style="background-color: red;">
+            <lightning-output-field field-name={billingCityField} ></lightning-output-field>
+            </div>
+            <div style="background-color: purple;">
+            <lightning-output-field field-name={billingCountryField} ></lightning-output-field>
+            </div>
+        </lightning-record-view-form>
+    </lightning-card>
+    </div>
+</template>

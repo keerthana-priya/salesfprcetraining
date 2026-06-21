@@ -1,0 +1,14 @@
+<template>
+    <lightning-card title="Hello Conditional Rendering">
+        <lightning-input type="checkbox" label="Show Details" onchange={handleChangeTemplate}></lightning-input>
+        <template lwc:if={firstTemplate}>
+            <p>This is the first template.</p>
+        </template>
+        <template lwc:elseif={secondTemplate}>
+            <p>This is the second template.</p>
+        </template> 
+         <template lwc:else>
+            <p>No template is selected.</p> 
+        </template>
+    </lightning-card>
+</template>

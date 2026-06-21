@@ -1,0 +1,35 @@
+.custom-button1{
+    --slds-c-button-base-color-background: pink;
+    --slds-c-button-base-color-border: black;
+    --slds-c-button-base-color-text: black;
+}
+.custom-button2{
+    --slds-c-button-neutral-color-background: lightblue;
+    --slds-c-button-neutral-color-border: black;
+    --slds-c-button-neutral-color-text: black;
+}
+.custom-button3{
+    --slds-c-button-brand-color-background: lightgreen;
+    --slds-c-button-brand-color-border: black;
+    --slds-c-button-brand-color-text: black;
+}
+.custom-button4{
+    --slds-c-button-brand-outline-color-background: lightyellow;
+    --slds-c-button-brand-outline-color-border: black;
+    --slds-c-button-brand-outline-color-text: black;
+}
+.custom-button5{
+    --slds-c-button-destructive-color-background: lightcoral;
+    --slds-c-button-destructive-color-border: black;
+    --slds-c-button-destructive-color-text: black;
+}
+.custom-button6{
+    --slds-c-button-destructive-text-color-background: lightyellow;
+    --slds-c-button-destructive-text-color-border: black;
+    --slds-c-button-destructive-text-color-text: black;
+}
+.custom-button7{
+    --slds-c-button-success-color-background: lightgreen;
+    --slds-c-button-success-color-border: black;
+    --slds-c-button-success-color-text: black;
+}

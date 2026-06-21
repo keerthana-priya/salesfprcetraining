@@ -1,0 +1,17 @@
+<template>
+    <lightning-card title="Wire Function Example" icon-name="custom:custom63">
+        <div class="slds-m-around_medium">
+            <lightning-input type="search" onchange={handleChange} class="slds-m-bottom_small" label="Search"></lightning-input>
+            <template if:true={accounts.data}>
+                <template for:each={accounts.data} for:item="account">
+                    <lightning-layout vertical-align="center" key={account.id}>
+                        <li>
+                            {account.Id}
+                            {account.Name}
+                        </li>
+                    </lightning-layout>
+                </template>
+            </template>
+        </div>
+    </lightning-card>
+</template>
